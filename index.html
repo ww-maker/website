@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>去旅行 · 中国深度旅行志</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  
+ <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-3" href="index.html">
+        <i class="fas fa-plane-departure text-primary"></i> 去旅行<span class="text-primary">·中国志</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#travelNavbar"
+        aria-controls="travelNavbar" aria-expanded="false" aria-label="导航菜单">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="travelNavbar">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-3">
+          <li class="nav-item"><a class="nav-link active" href="index.html">首页</a></li>
+          <li class="nav-item"><a class="nav-link" href="#destinations">目的地</a></li>
+          <li class="nav-item"><a class="nav-link" href="#stories">旅行故事</a></li>
+    
+          <li class="nav-item"><a class="nav-link" href="sub-destinations.html"><i class="fas fa-map-marked-alt"></i>
+              精选目的地</a></li>
+          <li class="nav-item"><a class="nav-link" href="sub-guide.html"><i class="fas fa-book-open"></i> 旅行锦囊</a></li>
+        </ul>
+        <form class="d-flex" role="search" onsubmit="alert('搜索功能即将开放，敬请期待～'); return false;">
+          <input class="form-control me-2" type="search" placeholder="想去哪儿？" aria-label="Search">
+          <button class="btn btn-outline-primary" type="submit"><i class="fas fa-search"></i></button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <div class="hero-travel px-4 pt-5 my-5 text-center border-bottom">
+    <h1 class="display-4 fw-bold text-body-emphasis">出发吧，发现中国之美 🌏</h1>
+    <div class="col-lg-6 mx-auto">
+      <p class="lead mb-4">记录真实的国内旅行故事，分享深度攻略与地道风物。从江南水乡到西北大漠，每一次出发，都是与华夏山河的热恋。</p>
+      <div class="d-grid gap-2 d-sm-flex justify-content-sm-center mb-5">
+        <a href="sub-destinations.html" class="btn btn-primary btn-lg px-4 me-sm-3"><i
+            class="fas fa-globe-americas"></i> 探索目的地</a>
+        <a href="sub-guide.html" class="btn btn-outline-secondary btn-lg px-4"><i class="fas fa-lightbulb"></i> 旅行锦囊</a>
+      </div>
+    </div>
+    <div class="overflow-hidden" style="max-height: 30vh;">
+      <div class="container px-5">
+
+        <img src="zhongguo.png" class="img-fluid border rounded-3 shadow-lg mb-4" alt="好风光" width="800" height="300"
+          loading="lazy">
+      </div>
+    </div>
+  </div>
+
+  <div class="container px-4 py-5" id="featured-3">
+    <h2 class="pb-2 border-bottom">✨ 为什么跟我去旅行？</h2>
+    <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+      <div class="feature col">
+        <div class="feature-icon mb-3"><i class="fas fa-hiking"></i></div>
+        <h3 class="fs-2">深度体验</h3>
+        <p>拒绝走马观花，融入当地生活，挖掘国内小众秘境与市井烟火，让旅行更有温度。</p>
+        <a href="sub-destinations.html" class="icon-link text-primary"> 查看深度线路 →</a>
+      </div>
+      <div class="feature col">
+        <div class="feature-icon mb-3"><i class="fas fa-camera-retro"></i></div>
+        <h3 class="fs-2">真实分享</h3>
+        <p>每一篇游记都亲身体验，附详细花费、交通贴士和避坑指南，帮你少走弯路。</p>
+        <a href="#stories" class="icon-link text-primary"> 阅读旅行故事 →</a>
+      </div>
+      <div class="feature col">
+        <div class="feature-icon mb-3"><i class="fas fa-utensils"></i></div>
+        <h3 class="fs-2">生活妙招</h3>
+        <p>寻觅街头老店、地方小吃，用味蕾记住每一座城市的性格。</p>
+        <a href="sub-guide.html" class="icon-link text-primary"> 打开百宝箱 →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container my-5" id="destinations">
+    <h2 class="text-center mb-4">📸 心之所向 · 锦绣中国</h2>
+    <div id="travelCarousel" class="carousel slide shadow-lg rounded-4 overflow-hidden" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+          aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="yunnan2.png" class="d-block w-100" alt="云南梅里雪山">
+          <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-3 p-3">
+            <h5>🏔️ 云南 · 梅里雪山</h5>
+            <p>日照金山，人间至美，藏区八大神山之首。</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="gansu1.png" class="d-block w-100" alt="甘肃敦煌鸣沙山">
+          <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-3 p-3">
+            <h5>🐫 甘肃 · 敦煌鸣沙山</h5>
+            <p>大漠孤烟直，长河落日圆，丝路千年回响。</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="sichuan2.png" class="d-block w-100" alt="四川九寨沟">
+          <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-3 p-3">
+            <h5>💧 四川 · 九寨沟</h5>
+            <p>翠海叠瀑，人间仙境，童话世界。</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#travelCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#travelCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="container px-4 py-5" id="subpages">
+    <h2 class="text-center fw-semibold mb-5">📌 旅行必备 · 两大宝藏子网页</h2>
+    <div class="row g-5 justify-content-center">
+      <div class="col-md-6 col-lg-5">
+        <div class="card subpage-card h-100 border-0 shadow rounded-4 p-4">
+          <div class="card-body text-center">
+            <i class="fas fa-map-marked-alt fa-3x text-primary mb-3"></i>
+            <h3 class="card-title fw-bold">🗺️ 精选目的地</h3>
+            <p class="card-text text-muted">涵盖国内著名旅行地 · 自由行路线 · 隐藏玩法 · 当地体验</p>
+            <hr>
+            <div class="small text-secondary">
+              <span class="badge bg-primary bg-opacity-10 text-dark p-2 me-2">云南雨崩</span>
+              <span class="badge bg-primary bg-opacity-10 text-dark p-2 me-2">甘肃河西走廊</span>
+              <span class="badge bg-primary bg-opacity-10 text-dark p-2">川西色达</span>
+            </div>
+            <a href="sub-destinations.html" class="btn btn-travel mt-4 px-4 rounded-pill">🌍 进入子网页 →</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-5">
+        <div class="card subpage-card h-100 border-0 shadow rounded-4 p-4">
+          <div class="card-body text-center">
+            <i class="fas fa-book-open fa-3x text-primary mb-3"></i>
+            <h3 class="card-title fw-bold">🎒 旅行锦囊</h3>
+            <p class="card-text text-muted">超实用攻略 · 行李清单 · 省钱妙招 · 签证指南 · 安全贴士</p>
+            <hr>
+            <div class="small text-secondary">
+              <span class="badge bg-primary bg-opacity-10 text-dark p-2 me-2">国内高铁游</span>
+              <span class="badge bg-primary bg-opacity-10 text-dark p-2 me-2">青甘大环线</span>
+              <span class="badge bg-primary bg-opacity-10 text-dark p-2">摄影技巧</span>
+            </div>
+            <a href="sub-guide.html" class="btn btn-travel mt-4 px-4 rounded-pill">📖 进入子网页 →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+   
+  <div class="container my-5" id="stories">
+    <h2 class="text-center mb-4">✈️ 近期国内旅记</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 rounded-4">
+          <img src="yunnan1.png" class="card-img-top rounded-top-4" alt="云南雨崩">
+          <div class="card-body">
+            <h5 class="card-title"><i class="fas fa-mountain"></i> 云南 · 雨崩徒步</h5>
+            <p class="card-text">梅里雪山脚下的世外桃源，神瀑、冰湖、日照金山，眼睛在天堂。</p>
+            <a href="article-yunnan.html" class="btn btn-sm btn-outline-primary rounded-pill">阅读全文</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 rounded-4">
+          <img src="dunhuang1.png" class="card-img-top rounded-top-4" alt="敦煌">
+          <div class="card-body">
+            <h5 class="card-title"><i class="fas fa-landmark"></i> 敦煌 · 丝路华章</h5>
+            <p class="card-text">莫高窟壁画、鸣沙山月牙泉、雅丹魔鬼城，一眼千年的震撼。</p>
+            <a href="article-dunhuang.html" class="btn btn-sm btn-outline-primary rounded-pill">阅读全文</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 rounded-4">
+          <img src="guilin1.png" class="card-img-top rounded-top-4" alt="桂林阳朔">
+          <div class="card-body">
+            <h5 class="card-title"><i class="fas fa-water"></i> 桂林 · 山水甲天下</h5>
+            <p class="card-text">漓江竹筏、遇龙河漂流、十里画廊骑行，喀斯特地貌极致体验。</p>
+            <a href="article-guilin.html" class="btn btn-sm btn-outline-primary rounded-pill">阅读全文</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <footer class="container mt-5">
+    <div class="row row-cols-1 row-cols-md-3 py-5 my-4 border-top g-4">
+      <div class="col">
+        <h5 class="fw-bold"><i class="fas fa-address-card"></i> 联系信息</h5>
+        <div class="contact-info mt-3">
+          <p><i class="fas fa-map-marker-alt"></i> 云南省昆明市官渡区</p>
+          <p><i class="fas fa-phone-alt"></i> 138870*****</p>
+          <p><i class="fas fa-envelope"></i> 1218103***@qq.com</p>
+        </div>
+        <div class="mt-3">
+          <span class="fw-semibold">CONTACT ME</span>
+          <div class="mt-2">
+            <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-weixin"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <h5 class="fw-bold"><i class="fas fa-compass"></i> 探索</h5>
+        <ul class="nav flex-column mt-2">
+          <li class="nav-item mb-2"><a href="index.html" class="nav-link p-0 text-body-secondary">首页</a></li>
+          <li class="nav-item mb-2"><a href="sub-destinations.html" class="nav-link p-0 text-body-secondary">精选目的地</a>
+          </li>
+          <li class="nav-item mb-2"><a href="sub-guide.html" class="nav-link p-0 text-body-secondary">旅行锦囊</a></li>
+          <li class="nav-item mb-2"><a href="#stories" class="nav-link p-0 text-body-secondary">旅行故事</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h5 class="fw-bold"><i class="fas fa-newspaper"></i> 旅行通讯</h5>
+        <p class="small">订阅获取最新国内旅行灵感与折扣</p>
+        <form onsubmit="alert('感谢订阅！'); return false;" class="d-flex flex-column gap-2">
+          <input type="email" class="form-control form-control-sm" placeholder="你的邮箱" required>
+          <button class="btn btn-primary btn-sm" type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+    <div class="d-flex justify-content-between py-3 border-top">
+      <p class="text-body-secondary">© 2026 去旅行 · 我的国内旅行志 | 步履不停，发现华夏之美</p>
+      <p class="text-body-secondary"><i class="fas fa-heart text-danger"></i> 保持好奇</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+      if (link.href === window.location.href) link.classList.add('active');
+    });
+  </script>
+</body>
+
+</html>

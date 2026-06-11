@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>精选目的地 · 去旅行</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    body { background: #f8f9fa; }
+    .dest-card {
+      transition: 0.2s;
+      border: none;
+      border-radius: 1.5rem;
+      overflow: hidden;
+    }
+    .dest-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+    }
+    .btn-travel {
+      background-color: #0a58ca;
+      border-color: #0a58ca;
+    }
+    /* 关键修改：统一所有目的地图片的宽度和高度 */
+    .card-img-top {
+      width: 100%;
+      height: 220px;          /* 固定高度，可根据喜好调整（如 200px 或 240px） */
+      object-fit: cover;      /* 图片覆盖区域，不变形，可能裁剪边缘 */
+      object-position: center;
+    }
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html"><i class="fas fa-plane-departure text-primary"></i> 去旅行</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#subNav1">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="subNav1">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">首页</a></li>
+        <li class="nav-item"><a class="nav-link active" href="sub-destinations.html">精选目的地</a></li>
+        <li class="nav-item"><a class="nav-link" href="sub-guide.html">旅行锦囊</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container py-5">
+  <h1 class="text-center fw-bold mb-2">🗺️ 精选国内旅行目的地</h1>
+  <p class="text-center text-muted mb-5">从雪域高原到烟雨江南，总有下一站让你心动</p>
+  <div class="row g-4">
+    <!-- 卡片1：云南 · 梅里雨崩 使用 yunnan2.png -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card dest-card h-100 shadow-sm">
+        <img src="yunnan2.png" class="card-img-top" alt="云南梅里雪山">
+        <div class="card-body">
+          <h5 class="card-title">🏔️ 云南 · 梅里雨崩</h5>
+          <p class="card-text">徒步者的天堂，神山脚下与世隔绝的村落。</p>
+          <span class="badge bg-primary bg-opacity-10 text-primary">徒步</span> <span class="badge bg-primary bg-opacity-10 text-primary">摄影</span>
+        </div>
+      </div>
+    </div>
+    <!-- 卡片2：甘肃 · 河西走廊 使用 gansu1.png -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card dest-card h-100 shadow-sm">
+        <img src="gansu1.png" class="card-img-top" alt="甘肃河西走廊">
+        <div class="card-body">
+          <h5 class="card-title">🐫 甘肃 · 河西走廊</h5>
+          <p class="card-text">敦煌莫高窟、嘉峪关、张掖丹霞，丝绸之路千年回响。</p>
+          <span class="badge bg-primary bg-opacity-10 text-primary">历史</span> <span class="badge bg-primary bg-opacity-10 text-primary">自驾</span>
+        </div>
+      </div>
+    </div>
+    <!-- 卡片3：四川 · 九寨沟 使用 sichuan1.png -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card dest-card h-100 shadow-sm">
+        <img src="sichuan1.png" class="card-img-top" alt="四川九寨沟">
+        <div class="card-body">
+          <h5 class="card-title">🍂 四川 · 九寨沟</h5>
+          <p class="card-text">翠海、叠瀑、彩林、雪峰，童话世界。</p>
+          <span class="badge bg-primary bg-opacity-10 text-primary">自然风光</span> <span class="badge bg-primary bg-opacity-10 text-primary">秋季</span>
+        </div>
+      </div>
+    </div>
+    <!-- 卡片4：广西 · 桂林阳朔 使用 guangxi1.png -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card dest-card h-100 shadow-sm">
+        <img src="guangxi1.png" class="card-img-top" alt="广西桂林阳朔">
+        <div class="card-body">
+          <h5 class="card-title">⛰️ 广西 · 桂林阳朔</h5>
+          <p class="card-text">漓江山水、遇龙河漂流，喀斯特地貌精华。</p>
+          <span class="badge bg-primary bg-opacity-10 text-primary">骑行</span> <span class="badge bg-primary bg-opacity-10 text-primary">竹筏</span>
+        </div>
+      </div>
+    </div>
+    <!-- 卡片5：福建 · 厦门&土楼 使用 fujian1.png -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card dest-card h-100 shadow-sm">
+        <img src="fujian1.png" class="card-img-top" alt="福建土楼">
+        <div class="card-body">
+          <h5 class="card-title">🏮 福建 · 厦门 & 土楼</h5>
+          <p class="card-text">鼓浪屿的文艺，客家土楼的奇观。</p>
+          <span class="badge bg-primary bg-opacity-10 text-primary">海岛</span> <span class="badge bg-primary bg-opacity-10 text-primary">人文</span>
+        </div>
+      </div>
+    </div>
+    <!-- 卡片6：新疆 · 伊犁草原 使用 xinjiang1.png -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card dest-card h-100 shadow-sm">
+        <img src="xinjiang1.png" class="card-img-top" alt="新疆伊犁草原">
+        <div class="card-body">
+          <h5 class="card-title">🌾 新疆 · 伊犁草原</h5>
+          <p class="card-text">那拉提、喀拉峻、赛里木湖，塞外江南。</p>
+          <span class="badge bg-primary bg-opacity-10 text-primary">草原</span> <span class="badge bg-primary bg-opacity-10 text-primary">自驾</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="text-center mt-5">
+    <a href="index.html" class="btn btn-travel text-white rounded-pill px-4"><i class="fas fa-home"></i> 返回首页</a>
+  </div>
+</div>
+<footer class="bg-white mt-5 py-3 text-center text-muted border-top">
+  <small>© 2026 去旅行 · 精选目的地子网页 | 世界那么大，先从国内出发</small>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

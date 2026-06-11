@@ -1,0 +1,68 @@
+    .feature-icon {
+      width: 4rem;
+      height: 4rem;
+      border-radius: 1rem;
+      background-color: #0d6efd;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.8rem;
+    }
+
+    .hero-travel {
+      background: linear-gradient(135deg, #e7f1ff 0%, #d4e4fc 100%);
+    }
+
+    .card-img-top {
+      height: 400px;
+      object-fit: cover;
+    }
+
+    .carousel-item img {
+      width: 413px;
+      height: 626px;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .btn-travel {
+      background-color: #0a58ca;
+      border-color: #0a58ca;
+      color: white;
+    }
+
+    .btn-travel:hover {
+      background-color: #084298;
+    }
+
+    .subpage-card {
+      transition: transform 0.2s ease;
+      border-left: 6px solid #0d6efd;
+    }
+
+    .subpage-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.08);
+    }
+
+    footer a {
+      text-decoration: none;
+    }
+
+    .social-icon {
+      font-size: 1.5rem;
+      margin-right: 1rem;
+      color: #6c757d;
+      transition: 0.2s;
+    }
+
+    .social-icon:hover {
+      color: #0d6efd;
+    }
+
+    .contact-info i {
+      width: 2rem;
+      color: #0d6efd;
+    }
+  
